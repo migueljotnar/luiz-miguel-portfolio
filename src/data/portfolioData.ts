@@ -203,16 +203,7 @@ export const portfolioData: PortfolioData = {
   //   technologyIds: ['react', 'typescript', 'tailwind'],
   //   links: { repository: 'https://github.com/...', deploy: 'https://...' },
   // },
-  projects: [
-    {
-      id: 'jmkt',
-      title: 'Jessyane Soares · Portfólio de Marketing',
-      description:
-        'Site-catálogo para uma profissional de marketing apresentar seus serviços e a qualidade das entregas. O cliente navega pelos pacotes, seleciona os de interesse e recebe um pedido de orçamento já estruturado para enviar pelo WhatsApp.',
-      technologyIds: ['react', 'typescript', 'tailwind', 'react-router', 'vite'],
-      links: { repository: 'https://github.com/migueljotnar/jmkt', deploy: 'https://jmkt-ten.vercel.app/' },
-    },
-  ],
+  projects: [],
 
   /* ---------------------------------------------------------------------- */
   /*  Contatos                                                              */

@@ -18,6 +18,7 @@ Detalhes da interface:
 
 - **Projetos ligados às tecnologias:** o painel de uma tecnologia tem o atalho "ver em PROJETOS →", que abre a seção Projetos já filtrada por ela.
 - **Menu com scroll-spy:** o item da seção visível fica destacado, e links com âncora (ex.: `/#projetos`) abrem direto na seção.
+- **Menu no celular:** abaixo de 768 px os links vão para um menu hambúrguer, com o monograma "LM" no centro do header.
 - **Acessibilidade:** com "reduzir movimento" ativado no sistema, o efeito de digitação é desligado.
 - **Responsivo:** o layout se adapta do celular ao desktop.
 

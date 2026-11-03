@@ -35,13 +35,9 @@
 }
 
 @layer base {
-  /* Altura do menu fixo: no celular ele quebra em duas linhas. */
+  /* Altura do menu fixo (no celular os links ficam no menu hambúrguer, então é a mesma). */
   :root {
-    --header-height: 4.5rem;
-
-    @media (width >= 40rem) {
-      --header-height: 3.25rem;
-    }
+    --header-height: 3.5rem;
   }
 
   html {

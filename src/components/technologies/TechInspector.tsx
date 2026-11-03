@@ -30,7 +30,6 @@ export function TechInspector({ id, technology, ref, onShowProjects }: TechInspe
             <Field label="NOME">
               <span className="font-semibold text-term-bright">{technology.name}</span>
             </Field>
-            <Field label="PACOTE">{technology.packageName}</Field>
             <Field label="CATEGORIA">{technology.category}</Field>
             <Field label="USO">
               <span className="leading-relaxed text-pretty">{technology.description}</span>
@@ -38,7 +37,7 @@ export function TechInspector({ id, technology, ref, onShowProjects }: TechInspe
             <Field label="PROJETOS">
               {projects.length === 0 ? (
                 <span className="text-term-muted">
-                  <StatusTag status="info" /> nenhum projeto publicado ainda
+                  <StatusTag status="info" /> nenhum projeto publicado com esta tecnologia
                 </span>
               ) : (
                 <div className="flex flex-col gap-1.5">

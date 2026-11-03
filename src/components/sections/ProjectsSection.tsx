@@ -1,6 +1,6 @@
 import { portfolioData } from '../../data/portfolioData';
 import { getSectionMeta } from '../../lib/sections';
-import { getProjectsByTechnology, getTechnology } from '../../lib/technologies';
+import { getProjectsByTechnology } from '../../lib/technologies';
 import type { TechnologyId } from '../../types/portfolio';
 import { Section } from '../layout/Section';
 import { SectionTitle } from '../layout/SectionTitle';
@@ -22,7 +22,7 @@ export function ProjectsSection({ filter, onFilterChange }: ProjectsSectionProps
   const { projects } = portfolioData;
   const visible = filter ? getProjectsByTechnology(filter) : projects;
   // O prompt reflete o filtro, como no CMD: `dir projetos | findstr react`.
-  const command = filter ? `${SECTION.command} | findstr ${getTechnology(filter).packageName}` : SECTION.command;
+  const command = filter ? `${SECTION.command} | findstr ${filter}` : SECTION.command;
 
   return (
     <Section id={SECTION.id}>

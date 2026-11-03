@@ -1,5 +1,4 @@
 import type { Technology } from '../../types/portfolio';
-import { StatusTag } from '../terminal/StatusTag';
 import { CARD_SURFACE } from '../ui/Card';
 import { TechIcon } from '../ui/TechIcon';
 
@@ -11,7 +10,7 @@ interface TechCardProps {
   onSelect: () => void;
 }
 
-/** Tecnologia exibida como "módulo instalado", ex.: `[OK] typescript`. */
+/** Tecnologia exibida como "módulo instalado": ícone e nome; os detalhes ficam no painel de inspeção. */
 export function TechCard({ technology, selected, controlsId, onSelect }: TechCardProps) {
   return (
     <button
@@ -23,16 +22,9 @@ export function TechCard({ technology, selected, controlsId, onSelect }: TechCar
         selected ? 'border-term-bright' : 'border-term-border hover:border-term-border-strong'
       }`}
     >
-      <TechIcon
-        id={technology.id}
-        className={`size-10 transition-colors ${
-          selected ? 'text-term-bright' : 'text-term-dim group-hover:text-term-text'
-        }`}
-      />
+      {/* Cor da marca; o Next.js (preto) herda `text-term-bright`. */}
+      <TechIcon id={technology.id} className="size-10 text-term-bright" />
       <span className="text-sm font-semibold text-term-bright">{technology.name}</span>
-      <span className="text-xs text-term-muted">
-        <StatusTag status="ok" /> {technology.packageName}
-      </span>
     </button>
   );
 }

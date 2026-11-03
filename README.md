@@ -12,7 +12,7 @@ O site imita uma janela do **CMD do Windows**: cada seção é a saída de um co
 | SOBRE MIM | `type sobre_mim.txt` | Apresentação, formação acadêmica, foco técnico e filosofia de código |
 | TECNOLOGIAS | `dir tecnologias` | Grade de tecnologias com painel de inspeção para cada uma |
 | PROJETOS | `dir projetos` | Projetos com filtro por tecnologia, repositório e deploy |
-| CONTATO | `ping contato` | LinkedIn, GitHub e Instagram, com botões de abrir e copiar |
+| CONTATO | `ping contato` | LinkedIn, GitHub e e-mail, com botões de abrir e copiar |
 
 Detalhes da interface:
 
@@ -120,4 +120,4 @@ scripts/optimize-photo.mjs  # otimização da foto
 
 - LinkedIn: [lmr-motadantas](https://www.linkedin.com/in/lmr-motadantas/)
 - GitHub: [migueljotnar](https://github.com/migueljotnar)
-- Instagram: [@migueljotnar](https://www.instagram.com/migueljotnar/)
+- E-mail: [arquivos.docluiz@gmail.com](mailto:arquivos.docluiz@gmail.com)

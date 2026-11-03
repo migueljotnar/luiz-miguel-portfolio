@@ -1,5 +1,6 @@
 import { getTechnology } from '../../lib/technologies';
 import type { Project } from '../../types/portfolio';
+import { StatusTag } from '../terminal/StatusTag';
 import { ButtonLink } from '../ui/ButtonLink';
 import { Card } from '../ui/Card';
 import { TechIcon } from '../ui/TechIcon';
@@ -14,13 +15,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
 
   return (
     <Card className="flex h-full flex-col gap-4 text-left">
-      <div className="flex flex-col gap-1.5">
-        <p className="text-xs text-term-dim">
-          <span aria-hidden="true">&gt; </span>
-          {project.id}
-        </p>
-        <h3 className="font-semibold text-term-bright">{project.title}</h3>
-      </div>
+      <h3 className="font-semibold text-term-bright">{project.title}</h3>
 
       <p className="text-sm leading-relaxed text-pretty text-term-muted">{project.description}</p>
 
@@ -36,10 +31,15 @@ export function ProjectCard({ project }: ProjectCardProps) {
         ))}
       </ul>
 
-      {(deploy || repository) && (
+      {(deploy || repository || project.isCurrentSite) && (
         // `mt-auto` alinha os botões no rodapé mesmo com descrições de tamanhos diferentes.
         <div className="mt-auto flex flex-wrap gap-3 pt-2">
-          {deploy && (
+          {/* O projeto é esta página: em vez de um link para ela mesma, um aviso de status. */}
+          {project.isCurrentSite ? (
+            <span className="inline-flex items-center gap-2 rounded-md border border-dashed border-term-border-strong px-4 py-2 text-sm text-term-text">
+              <StatusTag status="active" /> você está aqui
+            </span>
+          ) : deploy && (
             <ButtonLink href={deploy} emphasis="primary" external>
               ver online ↗
             </ButtonLink>

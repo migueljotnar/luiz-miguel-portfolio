@@ -25,7 +25,8 @@ export function ProjectFilter({ value, onChange }: ProjectFilterProps) {
       </FilterPill>
       {options.map(({ technology, count }) => (
         <FilterPill key={technology.id} selected={value === technology.id} onClick={() => onChange(technology.id)}>
-          <TechIcon id={technology.id} className="size-3.5" />
+          {/* A pílula selecionada tem fundo claro: lá o ícone fica monocromático. */}
+          <TechIcon id={technology.id} className="size-3.5" colored={value !== technology.id} />
           {technology.name} <Count value={count} />
         </FilterPill>
       ))}

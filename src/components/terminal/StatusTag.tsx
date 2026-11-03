@@ -1,8 +1,9 @@
-type Status = 'ok' | 'info';
+type Status = 'ok' | 'info' | 'active';
 
 const STATUS_STYLES: Record<Status, { label: string; className: string }> = {
   ok: { label: 'OK', className: 'text-term-bright' },
   info: { label: 'INFO', className: 'text-term-muted' },
+  active: { label: 'ATIVO', className: 'text-term-bright' },
 };
 
 interface StatusTagProps {

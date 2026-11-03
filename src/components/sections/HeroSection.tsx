@@ -32,7 +32,7 @@ export function HeroSection() {
         </h1>
         <p className="sm:text-lg">{profile.headline}</p>
         <p className="text-sm text-term-muted">
-          <StatusTag status="ok" /> {education.level} em {education.degree} ({education.shortName})
+          <StatusTag status="ok" /> {education.level} em {education.degree}
         </p>
         <p className="max-w-2xl text-sm leading-relaxed text-pretty text-term-muted sm:text-base">{profile.summary}</p>
 

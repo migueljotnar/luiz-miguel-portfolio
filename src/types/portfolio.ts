@@ -58,8 +58,6 @@ export interface TerminalConfig {
 export interface Education {
   /** Nome completo do curso. */
   degree: string;
-  /** Sigla exibida em espaços curtos, ex.: "ADS". */
-  shortName: string;
   /** Grau acadêmico, ex.: "Tecnólogo". */
   level: string;
   /** Opcional até ser informado; a interface omite o campo quando ausente. */
@@ -138,8 +136,6 @@ export interface Technology {
   id: TechnologyId;
   /** Nome oficial, ex.: "Next.js". */
   name: string;
-  /** Nome no estilo pacote, exibido em linhas como `[OK] tailwindcss`. */
-  packageName: string;
   category: TechnologyCategory;
   /** Como o Luiz usa a tecnologia na prática (painel de inspeção). */
   description: string;
@@ -163,13 +159,18 @@ export interface Project {
   /** Relação com `Technology.id`; o compilador rejeita ids inexistentes. */
   technologyIds: TechnologyId[];
   links: ProjectLinks;
+  /**
+   * `true` quando o projeto é este próprio site: no lugar do botão "ver online"
+   * o card mostra o status "[ATIVO] você está aqui". Não precisa de `links.deploy`.
+   */
+  isCurrentSite?: boolean;
 }
 
 /* -------------------------------------------------------------------------- */
 /*  Contatos                                                                  */
 /* -------------------------------------------------------------------------- */
 
-export type ContactPlatform = 'linkedin' | 'github' | 'instagram';
+export type ContactPlatform = 'linkedin' | 'github' | 'email';
 
 export interface Contact {
   platform: ContactPlatform;
@@ -177,16 +178,8 @@ export interface Contact {
   label: string;
   /** Usuário exibido e copiado, ex.: "@luizmiguel". */
   handle: string;
+  /** Link do perfil; para `email`, use `mailto:endereco`. */
   url: string;
-}
-
-/* -------------------------------------------------------------------------- */
-/*  Rodapé                                                                    */
-/* -------------------------------------------------------------------------- */
-
-export interface FooterContent {
-  /** Título exibido abaixo do nome, ex.: "Desenvolvedor". */
-  title: string;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -202,5 +195,4 @@ export interface PortfolioData {
   technologies: Technology[];
   projects: Project[];
   contacts: Contact[];
-  footer: FooterContent;
 }

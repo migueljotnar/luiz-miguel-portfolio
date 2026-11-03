@@ -11,7 +11,6 @@ import type { Education, PortfolioData } from '../types/portfolio';
 /** Formação: usada no perfil (INÍCIO) e no bloco de formação (SOBRE MIM). */
 const education: Education = {
   degree: 'Análise e Desenvolvimento de Sistemas',
-  shortName: 'ADS',
   level: 'Tecnólogo',
   // institution: 'Nome da instituição',
   // completionYear: 2025,
@@ -56,8 +55,7 @@ export const portfolioData: PortfolioData = {
     displayName: 'Luiz Miguel',
     headline: 'Desenvolvedor Web · Front-end',
     education,
-    summary:
-      'Desenvolvedor web formado em Análise e Desenvolvimento de Sistemas, focado em interfaces modernas com React, Next.js e TypeScript. Construo aplicações com tipagem estática, componentes reutilizáveis e código organizado para ser fácil de manter.',
+    summary: 'Construo aplicações web com React, Next.js e TypeScript.',
     photo: {
       // Gerada por `npm run optimize:photo` a partir de `media/profile-original.jpg`.
       src: 'profile.webp',
@@ -71,13 +69,12 @@ export const portfolioData: PortfolioData = {
   /* ---------------------------------------------------------------------- */
   about: {
     intro:
-      'Sou tecnólogo em Análise e Desenvolvimento de Sistemas e desenvolvedor web com foco em front-end. A graduação me deu base para enxergar o software como um todo, do levantamento de requisitos à entrega, e hoje aplico essa visão construindo interfaces com React, Next.js e TypeScript.',
+      'A graduação me deu visão do ciclo completo do software, do levantamento de requisitos à entrega. No front-end, aplico essa visão escrevendo código previsível: fácil de ler, testar e evoluir.',
     blocks: [
       {
         id: 'formacao',
         title: 'FORMAÇÃO ACADÊMICA',
         items: [
-          `${education.level} em ${education.degree} (${education.shortName})`,
           'Análise de requisitos e modelagem de sistemas',
           'Programação orientada a objetos',
           'Banco de dados relacional e SQL',
@@ -88,10 +85,9 @@ export const portfolioData: PortfolioData = {
         id: 'foco',
         title: 'FOCO TÉCNICO',
         items: [
-          'Desenvolvimento front-end',
-          'Ecossistema React e Next.js',
           'Interfaces responsivas e acessíveis',
           'Consumo de APIs REST',
+          'Performance e SEO',
         ],
       },
       {
@@ -101,7 +97,7 @@ export const portfolioData: PortfolioData = {
           'Tipagem estática para pegar erros cedo',
           'Componentes pequenos e reutilizáveis',
           'Dados separados da interface',
-          'Semântica e performance desde o início',
+          'HTML semântico',
         ],
       },
     ],
@@ -114,7 +110,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'javascript',
       name: 'JavaScript',
-      packageName: 'javascript',
       category: 'linguagem',
       description:
         'Base de toda a lógica no navegador: manipulação de dados, eventos, assincronismo com Promises e async/await e recursos modernos do ECMAScript.',
@@ -122,7 +117,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'typescript',
       name: 'TypeScript',
-      packageName: 'typescript',
       category: 'linguagem',
       description:
         'Tipagem estrita de props, interfaces de domínio e modelos de dados, prevenindo erros em tempo de compilação e deixando o código autodocumentado.',
@@ -130,7 +124,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'tailwind',
       name: 'Tailwind CSS',
-      packageName: 'tailwindcss',
       category: 'estilização',
       description:
         'Estilização utilitária com design tokens centralizados no tema, layouts responsivos e consistência visual sem CSS duplicado.',
@@ -138,7 +131,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'react',
       name: 'React',
-      packageName: 'react',
       category: 'biblioteca',
       description:
         'Interfaces componentizadas e reutilizáveis, gerenciamento de estado com hooks e renderização orientada a dados.',
@@ -146,7 +138,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'react-router',
       name: 'React Router',
-      packageName: 'react-router-dom',
       category: 'biblioteca',
       description:
         'Navegação entre páginas em aplicações React sem recarregar o site, com rotas dinâmicas por parâmetro, redirecionamentos e rolagem até âncoras.',
@@ -154,7 +145,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'nextjs',
       name: 'Next.js',
-      packageName: 'next',
       category: 'framework',
       description:
         'Aplicações React full-stack com roteamento baseado em arquivos, renderização no servidor (SSR/SSG) e otimizações de performance e SEO.',
@@ -162,7 +152,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'vite',
       name: 'Vite',
-      packageName: 'vite',
       category: 'ferramenta',
       description:
         'Ambiente de desenvolvimento com recarregamento instantâneo e build de produção otimizado, com divisão de código e assets minificados para deploy.',
@@ -170,7 +159,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'sql',
       name: 'SQL',
-      packageName: 'sql',
       category: 'linguagem',
       description:
         'Modelagem de bancos de dados relacionais, normalização e consultas com JOINs, agregações e filtros para extrair exatamente os dados de que a aplicação precisa.',
@@ -178,7 +166,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'docker',
       name: 'Docker',
-      packageName: 'docker',
       category: 'ferramenta',
       description:
         'Ambientes de desenvolvimento reproduzíveis com containers, Dockerfile e Docker Compose para subir aplicação e banco de dados com um único comando.',
@@ -186,7 +173,6 @@ export const portfolioData: PortfolioData = {
     {
       id: 'git',
       name: 'Git',
-      packageName: 'git',
       category: 'ferramenta',
       description: 'Versionamento de código com commits atômicos, branches por funcionalidade e histórico legível.',
     },
@@ -203,7 +189,17 @@ export const portfolioData: PortfolioData = {
   //   technologyIds: ['react', 'typescript', 'tailwind'],
   //   links: { repository: 'https://github.com/...', deploy: 'https://...' },
   // },
-  projects: [],
+  projects: [
+    {
+      id: 'portfolio',
+      title: 'Este Portfólio',
+      description:
+        'Interface no estilo do CMD do Windows, com cada seção como a saída de um comando. O conteúdo vem de um único arquivo de dados tipado e os componentes apenas o renderizam. Filtro de projetos por tecnologia, menu com scroll-spy, suporte a movimento reduzido e deploy contínuo no GitHub Pages via GitHub Actions.',
+      technologyIds: ['react', 'typescript', 'tailwind', 'vite', 'git'],
+      links: { repository: 'https://github.com/migueljotnar/luiz-miguel-portfolio' },
+      isCurrentSite: true,
+    },
+  ],
 
   /* ---------------------------------------------------------------------- */
   /*  Contatos                                                              */
@@ -222,17 +218,10 @@ export const portfolioData: PortfolioData = {
       url: 'https://github.com/migueljotnar',
     },
     {
-      platform: 'instagram',
-      label: 'Instagram',
-      handle: '@migueljotnar',
-      url: 'https://www.instagram.com/migueljotnar/',
+      platform: 'email',
+      label: 'E-mail',
+      handle: 'arquivos.docluiz@gmail.com',
+      url: 'mailto:arquivos.docluiz@gmail.com',
     },
   ],
-
-  /* ---------------------------------------------------------------------- */
-  /*  Rodapé: nome completo (vem do perfil) e o título abaixo dele          */
-  /* ---------------------------------------------------------------------- */
-  footer: {
-    title: 'Desenvolvedor',
-  },
 };

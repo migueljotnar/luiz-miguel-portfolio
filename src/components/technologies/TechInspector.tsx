@@ -74,11 +74,11 @@ interface FieldProps {
   children: ReactNode;
 }
 
-/** Linha "chave  valor" do painel, como a saída de um comando de sistema. */
+/** Linha "chave  valor" do painel; a chave em verde, como no `Format-List` do PowerShell. */
 function Field({ label, children }: FieldProps) {
   return (
     <>
-      <dt className="text-xs leading-5 tracking-widest text-term-dim">{label}</dt>
+      <dt className="text-xs leading-5 font-semibold tracking-widest text-term-green">{label}</dt>
       <dd className="min-w-0">{children}</dd>
     </>
   );

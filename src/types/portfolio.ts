@@ -123,12 +123,9 @@ export type TechnologyId =
   | 'typescript'
   | 'tailwind'
   | 'react'
-  | 'react-router'
   | 'nextjs'
-  | 'vite'
   | 'sql'
-  | 'docker'
-  | 'git';
+  | 'docker';
 
 export type TechnologyCategory = 'linguagem' | 'framework' | 'biblioteca' | 'estilização' | 'ferramenta';
 

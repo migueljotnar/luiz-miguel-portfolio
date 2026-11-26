@@ -1,14 +1,4 @@
-import {
-  siDocker,
-  siGit,
-  siJavascript,
-  siNextdotjs,
-  siReact,
-  siReactrouter,
-  siTailwindcss,
-  siTypescript,
-  siVite,
-} from 'simple-icons';
+import { siDocker, siJavascript, siNextdotjs, siReact, siTailwindcss, siTypescript } from 'simple-icons';
 import type { TechnologyId } from '../../types/portfolio';
 import { SvgIcon } from './SvgIcon';
 import type { IconShape } from './SvgIcon';
@@ -30,12 +20,9 @@ const TECH_ICONS: Record<TechnologyId, IconShape> = {
   typescript: siTypescript,
   tailwind: siTailwindcss,
   react: siReact,
-  'react-router': siReactrouter,
   nextjs: siNextdotjs,
-  vite: siVite,
   sql: DATABASE_ICON,
   docker: siDocker,
-  git: siGit,
 };
 
 interface TechIconProps {

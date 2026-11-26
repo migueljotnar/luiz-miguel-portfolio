@@ -1,7 +1,8 @@
 @import 'tailwindcss';
 
 /*
- * Design tokens do tema CMD (preto e branco, minimalista).
+ * Design tokens do tema de terminal: base em preto e branco, com cores de destaque
+ * só em palavras-chave (comandos, status, rótulos), como o realce do PowerShell.
  * Cada variável `--color-*` vira utilitário do Tailwind:
  *   --color-term-bright  ->  text-term-bright, bg-term-bright, border-term-bright...
  *
@@ -24,6 +25,14 @@
   --color-term-text: #cccccc;
   --color-term-muted: #9a9a9a;
   --color-term-dim: #767676;
+
+  /* Destaques (Campbell). Os tons escuros de vermelho e azul ficam de fora: pouco contraste no preto. */
+  --color-term-yellow: #f9f1a5; /* comandos */
+  --color-term-green: #16c60c; /* sucesso e rótulos de saída */
+  --color-term-green-dark: #13a10e; /* comentários */
+  --color-term-cyan: #61d6d6; /* informação */
+  --color-term-cyan-dark: #3a96dd; /* strings */
+  --color-term-red: #e74856; /* erros */
 
   --animate-blink: blink 1.1s step-end infinite;
 

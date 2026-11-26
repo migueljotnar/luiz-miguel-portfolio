@@ -136,25 +136,11 @@ export const portfolioData: PortfolioData = {
         'Interfaces componentizadas e reutilizáveis, gerenciamento de estado com hooks e renderização orientada a dados.',
     },
     {
-      id: 'react-router',
-      name: 'React Router',
-      category: 'biblioteca',
-      description:
-        'Navegação entre páginas em aplicações React sem recarregar o site, com rotas dinâmicas por parâmetro, redirecionamentos e rolagem até âncoras.',
-    },
-    {
       id: 'nextjs',
       name: 'Next.js',
       category: 'framework',
       description:
         'Aplicações React full-stack com roteamento baseado em arquivos, renderização no servidor (SSR/SSG) e otimizações de performance e SEO.',
-    },
-    {
-      id: 'vite',
-      name: 'Vite',
-      category: 'ferramenta',
-      description:
-        'Ambiente de desenvolvimento com recarregamento instantâneo e build de produção otimizado, com divisão de código e assets minificados para deploy.',
     },
     {
       id: 'sql',
@@ -169,12 +155,6 @@ export const portfolioData: PortfolioData = {
       category: 'ferramenta',
       description:
         'Ambientes de desenvolvimento reproduzíveis com containers, Dockerfile e Docker Compose para subir aplicação e banco de dados com um único comando.',
-    },
-    {
-      id: 'git',
-      name: 'Git',
-      category: 'ferramenta',
-      description: 'Versionamento de código com commits atômicos, branches por funcionalidade e histórico legível.',
     },
   ],
 
@@ -195,7 +175,7 @@ export const portfolioData: PortfolioData = {
       title: 'Este Portfólio',
       description:
         'Interface no estilo do CMD do Windows, com cada seção como a saída de um comando. O conteúdo vem de um único arquivo de dados tipado e os componentes apenas o renderizam. Filtro de projetos por tecnologia, menu com scroll-spy, suporte a movimento reduzido e deploy contínuo no GitHub Pages via GitHub Actions.',
-      technologyIds: ['react', 'typescript', 'tailwind', 'vite', 'git'],
+      technologyIds: ['react', 'typescript', 'tailwind'],
       links: { repository: 'https://github.com/migueljotnar/luiz-miguel-portfolio' },
       isCurrentSite: true,
     },

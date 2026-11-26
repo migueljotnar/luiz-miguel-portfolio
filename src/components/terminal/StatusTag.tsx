@@ -1,16 +1,18 @@
-type Status = 'ok' | 'info' | 'active';
+type Status = 'ok' | 'info' | 'active' | 'copied' | 'error';
 
 const STATUS_STYLES: Record<Status, { label: string; className: string }> = {
-  ok: { label: 'OK', className: 'text-term-bright' },
-  info: { label: 'INFO', className: 'text-term-muted' },
-  active: { label: 'ATIVO', className: 'text-term-bright' },
+  ok: { label: 'OK', className: 'text-term-green' },
+  info: { label: 'INFO', className: 'text-term-cyan' },
+  active: { label: 'ATIVO', className: 'text-term-green' },
+  copied: { label: 'COPIADO!', className: 'text-term-green' },
+  error: { label: 'ERRO', className: 'text-term-red' },
 };
 
 interface StatusTagProps {
   status: Status;
 }
 
-/** Indicador de status no estilo de log de sistema, ex.: `[OK]`. */
+/** Indicador de status no estilo de log de sistema, ex.: `[OK]`, com a cor do nível (verde, ciano, vermelho). */
 export function StatusTag({ status }: StatusTagProps) {
   const { label, className } = STATUS_STYLES[status];
 

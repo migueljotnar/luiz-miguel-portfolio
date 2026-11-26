@@ -1,14 +1,20 @@
+import type { ReactNode } from 'react';
 import { useCopyToClipboard } from '../../hooks/useCopyToClipboard';
 import type { CopyStatus } from '../../hooks/useCopyToClipboard';
 import type { Contact } from '../../types/portfolio';
+import { StatusTag } from '../terminal/StatusTag';
 import { Card } from '../ui/Card';
 import { ContactIcon } from '../ui/ContactIcon';
 import { PILL_BASE, PILL_FILLED, PILL_OUTLINE } from '../ui/pill';
 
 /** Rótulo do botão de copiar após a tentativa, no estilo de log do terminal. */
-const COPY_LABELS: Record<Exclude<CopyStatus, 'idle'>, string> = {
-  copied: '[COPIADO!]',
-  error: '[ERRO] copie manualmente',
+const COPY_LABELS: Record<Exclude<CopyStatus, 'idle'>, ReactNode> = {
+  copied: <StatusTag status="copied" />,
+  error: (
+    <>
+      <StatusTag status="error" /> copie manualmente
+    </>
+  ),
 };
 
 interface ContactCardProps {

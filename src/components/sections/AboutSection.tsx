@@ -30,7 +30,8 @@ export function AboutSection() {
             {about.blocks.map((block) => (
               <div key={block.id} className="flex flex-col gap-3">
                 <h3 className="text-xs font-semibold tracking-widest text-term-bright">
-                  <span aria-hidden="true" className="text-term-dim">
+                  {/* `##` em verde, a cor de comentário do PowerShell. */}
+                  <span aria-hidden="true" className="text-term-green-dark">
                     ##{' '}
                   </span>
                   {block.title}

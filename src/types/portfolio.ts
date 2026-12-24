@@ -125,7 +125,8 @@ export type TechnologyId =
   | 'react'
   | 'nextjs'
   | 'sql'
-  | 'docker';
+  | 'docker'
+  | 'powershell';
 
 export type TechnologyCategory = 'linguagem' | 'framework' | 'biblioteca' | 'estilização' | 'ferramenta';
 

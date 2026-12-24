@@ -9,6 +9,12 @@ const DATABASE_ICON: IconShape = {
   hex: '4479A1',
 };
 
+/** Janela inclinada com `>_` vazado: o `simple-icons` não tem o ícone do PowerShell. */
+const POWERSHELL_ICON: IconShape = {
+  path: 'M5.4 4H22.4a1.2 1.2 0 0 1 1.17 1.47l-2.9 12.9A2.1 2.1 0 0 1 18.6 20H1.6a1.2 1.2 0 0 1-1.17-1.47l2.9-12.9A2.1 2.1 0 0 1 5.4 4zM9.6 6.8L8.2 8.2L11.9 11.9L6 16L7 17.4L14.4 12.4V11.4zM12 15.6v1.7h5.5v-1.7z',
+  hex: '5391FE',
+};
+
 /**
  * Ícone de cada tecnologia (pacote `simple-icons`, licença CC0), já com a cor da marca.
  * Nova tecnologia: importe o `si<Nome>` correspondente e registre aqui;
@@ -23,6 +29,7 @@ const TECH_ICONS: Record<TechnologyId, IconShape> = {
   nextjs: siNextdotjs,
   sql: DATABASE_ICON,
   docker: siDocker,
+  powershell: POWERSHELL_ICON,
 };
 
 interface TechIconProps {

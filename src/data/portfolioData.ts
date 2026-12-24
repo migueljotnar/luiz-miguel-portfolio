@@ -156,6 +156,13 @@ export const portfolioData: PortfolioData = {
       description:
         'Ambientes de desenvolvimento reproduzíveis com containers, Dockerfile e Docker Compose para subir aplicação e banco de dados com um único comando.',
     },
+    {
+      id: 'powershell',
+      name: 'PowerShell',
+      category: 'linguagem',
+      description:
+        'Automação de instalação e configuração no Windows com scripts modulares, registro de log, reversão de alterações em caso de falha e testes automatizados com Pester.',
+    },
   ],
 
   /* ---------------------------------------------------------------------- */
@@ -170,6 +177,15 @@ export const portfolioData: PortfolioData = {
   //   links: { repository: 'https://github.com/...', deploy: 'https://...' },
   // },
   projects: [
+    {
+      id: 'instalador-unificado',
+      title: 'Instalador Unificado',
+      description:
+        'Instalador em autoatendimento que prepara o computador de trabalho conforme o perfil do usuário: VPN, telefonia, driver e rede em um único .exe, sem depender do suporte para configurar cada ferramenta. Verifica a máquina antes de alterar qualquer coisa, desfaz tudo se algo falhar e retoma instalações interrompidas. Telas em Inno Setup, lógica em módulos PowerShell e testes com Pester.',
+      technologyIds: ['powershell'],
+      // Projeto de código fechado: o card fica sem botões.
+      links: {},
+    },
     {
       id: 'portfolio',
       title: 'Este Portfólio',

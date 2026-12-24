@@ -157,6 +157,8 @@ export interface Project {
   /** Relação com `Technology.id`; o compilador rejeita ids inexistentes. */
   technologyIds: TechnologyId[];
   links: ProjectLinks;
+  /** Aviso exibido no rodapé do card, ex.: por que o código não está disponível. */
+  notice?: string;
   /**
    * `true` quando o projeto é este próprio site: no lugar do botão "ver online"
    * o card mostra o status "[ATIVO] você está aqui". Não precisa de `links.deploy`.

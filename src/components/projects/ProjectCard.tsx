@@ -51,6 +51,12 @@ export function ProjectCard({ project }: ProjectCardProps) {
           )}
         </div>
       )}
+
+      {project.notice && (
+        <p className="mt-auto pt-2 text-xs leading-relaxed text-pretty text-term-muted">
+          <StatusTag status="info" /> {project.notice}
+        </p>
+      )}
     </Card>
   );
 }

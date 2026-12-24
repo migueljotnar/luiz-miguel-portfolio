@@ -183,8 +183,8 @@ export const portfolioData: PortfolioData = {
       description:
         'Instalador em autoatendimento que prepara o computador de trabalho conforme o perfil do usuário: VPN, telefonia, driver e rede em um único .exe, sem depender do suporte para configurar cada ferramenta. Verifica a máquina antes de alterar qualquer coisa, desfaz tudo se algo falhar e retoma instalações interrompidas. Telas em Inno Setup, lógica em módulos PowerShell e testes com Pester.',
       technologyIds: ['powershell'],
-      // Projeto de código fechado: o card fica sem botões.
       links: {},
+      notice: 'Código não disponível: projeto de uso interno, com repositório privado.',
     },
     {
       id: 'portfolio',
